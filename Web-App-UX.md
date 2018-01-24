@@ -1,8 +1,8 @@
-##Target audience
+## Target audience
 Adults/Young Adults.
 
 
-##Website goals & value proposition 
+## Website goals & value proposition 
 Our app’s goal is to provide people with information concerning the weather in their area. It will do this by presenting a simple interface that will include the hourly forecast and the weekly forecast.
 
 
