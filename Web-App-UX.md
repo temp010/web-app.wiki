@@ -7,9 +7,9 @@ Our app’s goal is to provide people with information concerning the weather in
 
 
 ## Competitive analysis 
-###      Weather(apple), 
-###      The Weather Network,
-###      Weather Bug.
+#### 1. Weather(apple)
+#### 2. The Weather Network
+#### 3. Weather Bug
 
 
 ## Sitemap & task flows: 
