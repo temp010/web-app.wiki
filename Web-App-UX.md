@@ -9,7 +9,8 @@ Our app’s goal is to provide people with information concerning the weather in
 ## Competitive analysis 
 #### 1. Weather(apple)
 #### 2. The Weather Network
-#### 3. Weather Bug
+#### 3. WeatherBug
+WeatherBug is a brand owned by GroundTruth, based in New York, NY that provides location-based advertising solutions to businesses. WeatherBug consists of a mobile app reporting hyperlocal live weather data to consumer users. WeatherBug has an average of 4.5 on all platforms for ratings, its not as popular as Weather by Apple or The Weather Network but people are still using it.
 
 
 ## Sitemap & task flows: 
@@ -36,4 +37,3 @@ These should be high-fidelity with some real text—paper is okay but use rulers
 
 
 Testable interactive prototype: We want to get this tested as soon as possible.
-
