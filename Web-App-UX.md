@@ -7,7 +7,8 @@ Our app’s goal is to provide people with information concerning the weather in
 
 
 ## Competitive analysis 
-#### 1. Weather(apple)
+#### 1. Weather (Apple)
+Apple’s weather app allows users to look up the weather by city name, postal code, and airport code. They can create a list of cities, and customize the order in which they appear. Users can view the forecast by hour or by day. The app comes pre-installed on every Apple device.
 #### 2. The Weather Network
 The Weather Network is a media company owned by Pelmorex. It informs its user of information about the weather on a multitude of digital platforms( responsive website, mobile/tablet) as well as TV apps. The Weather Network is currently available in Canada, the US, and the UK. The Weather Network also have successful weather counterparts: MétéoMédia, Eltiemop, Wetter Plus and Clima
 #### 3. WeatherBug
