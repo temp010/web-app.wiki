@@ -9,8 +9,9 @@ Our app’s goal is to provide people with information concerning the weather in
 ## Competitive analysis 
 #### 1. Weather(apple)
 #### 2. The Weather Network
+The Weather Network is a media company owned by Pelmorex. It informs its user of information about the weather on a multitude of digital platforms( responsive website, mobile/tablet) as well as TV apps. The Weather Network is currently available in Canada, the US, and the UK. The Weather Network also have successful weather counterparts: MétéoMédia, Eltiemop, Wetter Plus and Clima
 #### 3. WeatherBug
-WeatherBug is a brand owned by GroundTruth, based in New York, NY that provides location-based advertising solutions to businesses. WeatherBug consists of a mobile app reporting hyperlocal live weather data to consumer users. WeatherBug has an average of 4.5 on all platforms for ratings, its not as popular as Weather by Apple or The Weather Network but people are still using it. WeatherBug is available for Apple, Android, Windows, and they also have a website so that you can access their information from your computer. Weather bug uses blue, green, and white as their main colours, and they seem to be targeting audiences of all ages. 
+WeatherBug is a brand owned by GroundTruth, based in New York, NY that provides location-based advertising solutions to businesses. WeatherBug consists of a mobile app reporting hyperlocal live weather data to consumer users. WeatherBug has an average of 4.5 on all platforms for ratings, it's not as popular as Weather by Apple or The Weather Network but people are still using it. WeatherBug is available for Apple, Android, Windows, and they also have a website so that you can access their information from your computer. Weather bug uses blue, green, and white as their main colors, and they seem to be targeting audiences of all ages. 
 
 
 ## Sitemap & task flows: 
