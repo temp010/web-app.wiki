@@ -17,7 +17,7 @@ WeatherBug is a brand owned by GroundTruth, based in New York, NY that provides 
 
 ## Sitemap & task flows: 
 Include all the possible screens that the app would need and how the user will access those screens.
-
+![](https://imgur.com/a/4Xlap)
 
 ## A name & logo:
 TEMP
